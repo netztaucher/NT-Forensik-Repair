@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "description": "Domain-Registry für NT-Forensik-Repair (Karo-Briefings & Scope-Erkennung).",
+  "domains": {
+    "core": {
+      "name": "NT-Forensik-Repair Core",
+      "description": "Standard-Domäne für NT-Forensik-Repair.",
+      "includes": [
+        "Quellcode, Tests und Konfiguration dieses Repos"
+      ],
+      "excludes": [
+        "Echte Produktionsdaten und Secrets"
+      ]
+    }
+  }
+}
